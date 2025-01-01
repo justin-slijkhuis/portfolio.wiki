@@ -1,4 +1,4 @@
-# Functional Requirements
+# Accessing the requirements
 
 The functional requirements (in user story format) including MoSCoW prioritization can be found in the Trello workspace below.
 
@@ -6,7 +6,7 @@ https://trello.com/w/portfoliorequirements
 
 Inside the workspace there are 10 boards. Each board is a smaller part of the website, you could call this a section. For example board "Must - P1 - Projects" is the projects section.
 
-## Priority
+# Priority
 
 The name of the board defines the order that it is going to be build. At the start of the name, you see a MoSCoW priority. This indicates what sections need to be build to be able to release the portfolio for the first time. So the must have sections like projects and experiences are going to be build first before something like posts, events and books.
 
