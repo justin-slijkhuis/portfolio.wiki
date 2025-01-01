@@ -10,7 +10,7 @@ Everyone has to be able to use my portfolio. To challenge myself, I will be sett
 
 - **[accessibility-03]** Creating new Posts using the visual editor must force the user to create accessible content.
 
-## Performance (time-behaviour)
+# Performance (time-behaviour)
 
 Performance is insanely important to me, which I want to reflect on my portfolio. So I will be setting a high performance requirement. These are required for the portfolio part and are preferred for the CMS part.
 
@@ -36,19 +36,19 @@ Performance is insanely important to me, which I want to reflect on my portfolio
 
 - **[performance-11]** Displaying a list of content must use lazy loading or pagination to ensure adding content doesn't slow down the page loading time.
 
-## Capacity
+# Capacity
 
 The portfolio has to be able to handle multiple users at the same time. These are required for the portfolio part.
 
 - **[capacity-01]** The portfolio has to be able to handle 100 users at the same time.
 
-## Availability
+# Availability
 
 The portfolio has to be available at all times. These are required for the portfolio part and are preferred for the CMS part.
 
 - **[availability-01]** The portfolio has to be available 99.99% of the time.
 
-## Integrity
+# Integrity
 
 The CMS has to be secured in a way that makes sure someone can't change the portfolio making me look different than I am or deleting aspects about me.
 
@@ -64,7 +64,7 @@ The CMS has to be secured in a way that makes sure someone can't change the port
 
 - **[integrity-06]** The user must always login when opening the CMS, even if they logged in within the last 5 minutes.
 
-## Recoverability
+# Recoverability
 
 The portfolio has to be able to recover from disasters like someone deleting or changing data without my permission.
 
@@ -72,7 +72,7 @@ The portfolio has to be able to recover from disasters like someone deleting or 
 
 - **[recoverability-02]** A backup must be stored for at least 10 days.
 
-## User engagement
+# User engagement
 
 The portfolio has to be engaging to the user to browse further and get to know me better.
 
@@ -86,13 +86,13 @@ The portfolio has to be engaging to the user to browse further and get to know m
 
 - **[user-engagement-05]** The homepage must encourage users to view all the different important pages.
 
-## Analysability
+# Analysability
 
 The portfolio has to be able to be analysed to see how many people are visiting the portfolio and where they are from.
 
 - **[analysability-01]** The portfolio must have Google Analytics or a similar tool installed.
 
-## Confidentiality
+# Confidentiality
 
 The portfolio has to be confidential to the user.
 
@@ -100,7 +100,7 @@ The portfolio has to be confidential to the user.
 
 - **[confidentiality-02]** Any reference to a colleague must be approved by the colleague in text form, otherwise it must be shown as anonymous.
 
-## Scalability
+# Scalability
 
 I don't imagine the website becoming so big it needs to scale. Yet for future proofing the posts part, I will have a slight requirement.
 
