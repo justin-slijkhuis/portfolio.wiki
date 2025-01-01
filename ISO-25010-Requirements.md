@@ -1,6 +1,6 @@
 The requirements below follow the ISO 25010 standard. In case I use a different name, then the actual name will be specified in the brackets. For this portfolio, I will write tests for most of the requirements to make sure they succeed. The portfolio will be deployed using a pipeline which will run the tests before deploying the portfolio to ensure everything is okay before release.
 
-# Accessibility (inclusivity & user assistance)
+## Accessibility (inclusivity & user assistance)
 
 Everyone has to be able to use my portfolio. To challenge myself, I will be setting a high accessibility requirement. These are required for the portfolio part and are preferred for the CMS part.
 
