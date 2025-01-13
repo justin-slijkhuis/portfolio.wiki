@@ -1,5 +1,3 @@
-# Architecture
-
 As seen in the picture below, I came up with four different architectures which I tweaked a bit to solve the issues I found. This document describes each architecture and will end with a conclusion as to why architecture 3.3 was chosen.
 
 ![Architecture drawio](https://github.com/user-attachments/assets/e4a00961-c269-4a7c-b7b9-944d1097263f)
