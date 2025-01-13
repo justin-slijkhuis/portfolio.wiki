@@ -1,4 +1,4 @@
-Please read the pages above for more details
+Please read pages above for more details
 
 [Functional Requirements](https://trello.com/w/portfoliorequirements)
 
