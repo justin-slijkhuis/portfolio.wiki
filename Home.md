@@ -1,8 +1,8 @@
-Welcome to the portfolio wiki!
+Welcome to the portfolio wiki! 👋
 
-Here you can read all about requirements, architecture, designs and more. To quickly access the functional requirements and UI/UX design, you can take a look at the links in the sidebar. The pages can be found in the sidebar under the pages section. Pages are sorted in the order they were made so you know where to start and where to end. Yet you can skip to a specific document if you want.
+Here you can read all about requirements, architecture, designs and more. The in-depth documentation and quick access links can be found on the sidebar on the right.
 
-The text below is a summary of all pages combined in a concise way. If you wish to read things more in depth, then you can navigate to the page that is specified in each section.
+Below is a summary of all pages. If you wish to read things more in depth, then you can navigate to the page that is specified at the bottom of each section as 'Wiki Page'.
 
 ## 1. Functional Requirements
 
