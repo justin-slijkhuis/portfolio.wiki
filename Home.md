@@ -1,4 +1,4 @@
-Welcome to the portfolio wiki! 👋
+**Welcome to the portfolio wiki! 👋**
 
 Here you can read all about requirements, architecture, designs and more. The in-depth documentation and quick access links can be found on the sidebar on the right.
 
@@ -35,7 +35,7 @@ A total of 8 architectures have been designed that all focus on the non-function
 
 Advantages of this architecture are mainly in the fact that the CMS is unable to crash the portfolio if any issues arise. This ensures the portfolio stays available no matter what happens in the CMS. It is also cheaper than some of the other architectures that use an API to communicate with the database. Lastly it has improved security since the CMS will run on a different domain that allows the entire website to have the same security like IP or location validation.
 
-![Architecture 3 3 drawio](https://github.com/user-attachments/assets/5b2638fb-e0c0-4f70-821c-ea9371dc5d68)
+![Architecture 3 3 simplified drawio](https://github.com/user-attachments/assets/ca862b17-bf76-46e3-afce-59c702bd1ec5)
 
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/3.-Architecture-Design)
 
