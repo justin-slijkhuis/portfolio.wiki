@@ -41,6 +41,8 @@ Advantages of this architecture are mainly in the fact that the CMS is unable to
 
 ## 4. Architecture Prototype
 
+[Click here to navigate to the architecture prototype code](https://github.com/justin-slijkhuis/portfolio/tree/development/prototypes/architecture)
+
 There is one thing I needed to validate in the architecture and that is module federation. I had never used module federation before and all I knew is that it was only supported by WebPack while the Qwik framework uses Vite. So I found an NPM package that implements module federation for Vite. Yet I came across an error where Node ESM does not allow importing with the HTTP protocol.
 
 I did some research, tried a ton of fixes, but nothing really worked. So since module federation is not part of the must haves, I decided to let it go for now. However, I did open a discussion on the NPM package GitHub that can be found [here](https://github.com/originjs/vite-plugin-federation/discussions/669). I also asked help on StackOverflow which can be found [here](https://stackoverflow.com/staging-ground/79372614).
@@ -56,6 +58,8 @@ To be done...
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/5.-Database-Design)
 
 ## 6. Posts Prototype
+
+[Click here to navigate to the posts prototype code](https://github.com/justin-slijkhuis/portfolio/tree/development/prototypes/posts)
 
 One of the things that needed a bit of research was how to store posts to be able to display them to the user and how I would edit these posts using the visual editor. As mentioned before, this isn't a must have, so I kept it really simple. The prototype consisted of testing a Qwik functionality which is unable to do what I need to achieve and then I continued with a few extra attempts to see how the post would be stored.
 
