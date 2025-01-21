@@ -72,3 +72,15 @@ Eventually the result was to store the post using JSON. The JSON would consist o
 To be done...
 
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/7.-UI-Design)
+
+## 8. Front-end Implementation
+
+To be done...
+
+[Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/8.-Front%E2%80%90end-Implementation)
+
+## 9. Hostrin
+
+To be done...
+
+[Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/9.-Hosting)
