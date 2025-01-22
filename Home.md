@@ -45,9 +45,9 @@ Advantages of this architecture are mainly in the fact that the CMS is unable to
 
 There is one thing I needed to validate in the architecture and that is module federation. I had never used module federation before and all I knew is that it was only supported by WebPack while the Qwik framework uses Vite. So I found an NPM package that implements module federation for Vite. Yet I came across an error where Node ESM does not allow importing with the HTTP protocol.
 
-I did some research, tried a ton of fixes, but nothing really worked. So since module federation is not part of the must haves, I decided to let it go for now. However, I did open a discussion on the NPM package GitHub that can be found [here](https://github.com/originjs/vite-plugin-federation/discussions/669). I also asked help on StackOverflow which can be found [here](https://stackoverflow.com/staging-ground/79372614).
+I did some research, tried a ton of fixes, but nothing really worked. So since module federation is not part of the must haves, I decided to let it go for now. However, I did open a discussion on the NPM package GitHub that can be found [here](https://github.com/originjs/vite-plugin-federation/discussions/669). I also asked help on StackOverflow which can be found [here](https://stackoverflow.com/questions/79375328/protocol-http-is-not-support-by-the-default-esm-loader).
 
-After a few comments, someone came with a different NPM package for achieving the same result. I tried it and came across a new issue which uses require instead of import which ESM does not like. This is added to the StackOverflow page to see if anyone knows what to do.
+After a few comments on the [staging ground](https://stackoverflow.com/staging-ground/79372614), someone came with a different NPM package for achieving the same result. I tried it and came across a new issue which uses require instead of import which ESM does not like. This is added to the StackOverflow page to see if anyone knows what to do.
 
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/4.-Architecture-Prototype)
 
