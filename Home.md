@@ -51,9 +51,9 @@ After a few comments on the [staging ground](https://stackoverflow.com/staging-g
 
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/4.-Architecture-Prototype)
 
-## 5. Database Design
+## 5. Database Designs
 
-To be done...
+All the database designs are kept as simple as possible by splitting it up per section and per MoSCoW prioritization. These designs brought up some questions and new ideas for the portfolio which have been added to the Trello functional requirements. There is no short conclusion for these designs. So in case you want to see them, then navigate to the database designs page.
 
 [Wiki Page](https://github.com/justin-slijkhuis/portfolio/wiki/5.-Database-Design)
 
